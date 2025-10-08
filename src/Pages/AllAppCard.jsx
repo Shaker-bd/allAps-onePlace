@@ -4,11 +4,14 @@ import Rating from "../assets/icon-ratings.png";
 import { Link } from "react-router";
 
 const AllAppCard = ({ data }) => {
-  const { title, downloads, image, ratingAvg } = data;
+  const { title, downloads, image, ratingAvg, id } = data;
   const downloadMilion = Number(downloads) / 1000000;
-  console.log(downloadMilion);
+
   return (
-    <Link className="card bg-base-100 shadow-sm p-5 m-3 hover:scale-110 transition ease-in-out flex flex-col justify-between">
+    <Link
+      to={`/apps/${id}`}
+      className="card bg-base-100 shadow-sm p-5 m-3 hover:scale-110 transition ease-in-out flex flex-col justify-between"
+    >
       <figure className="overflow-hidden">
         <img className="w-full h-full object-cover" src={image} alt="Shoes" />
       </figure>

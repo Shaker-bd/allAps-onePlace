@@ -3,7 +3,8 @@ import React from "react";
 import Banner from "../Components/Banner";
 import useAppData from "../Hooks/useAppData";
 import AppCard from "../Components/AppCard";
-import { NavLink } from "react-router";
+import { Link } from "react-router";
+import { ChevronsRight } from "lucide-react";
 
 const Home = () => {
   const allData = useAppData();
@@ -25,9 +26,14 @@ const Home = () => {
           <AppCard data={data}></AppCard>
         ))}
       </div>
-      <NavLink to="/apps" className="btn btn-primary text-center">
-        All Apps
-      </NavLink>
+      <div className="text-right m-5">
+        <Link
+          to="/apps"
+          className="btn btn-primary btn-wide text-center text-lg font-semibold"
+        >
+          All Apps <ChevronsRight />
+        </Link>
+      </div>
     </div>
   );
 };

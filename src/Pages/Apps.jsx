@@ -12,14 +12,16 @@ const Apps = () => {
         product.title.toLowerCase().includes(searchData)
       )
     : useData;
-  // setSearch(searchProduct);
+  // if (searchProduct.length === 0) {
+  //   console.log("No app found");
+  // }
   return (
     <div className="container my-10">
       <div className="flex justify-between items-center px-10 my-5">
         <h2 className="text-lg font-bold">
-          All Products{" "}
+          All Apps{" "}
           <span className="text-[12px] text-gray-400">
-            ({searchProduct.length}) product found
+            ({searchProduct.length}) apps found
           </span>
         </h2>
         <label className="input">
@@ -31,11 +33,18 @@ const Apps = () => {
           />
         </label>
       </div>
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 mx-auto">
-        {searchProduct.map((data) => (
-          <AllAppCard data={data} key={data.id}></AllAppCard>
-        ))}
-      </div>
+      {searchProduct.length === 0 ? (
+        <div className="text-center text-gray-500 mt-10">
+          <h3 className="text-xl md:text-2xl font-bold">No apps found 😢</h3>
+          <p>Try searching with a different keyword.</p>
+        </div>
+      ) : (
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 mx-auto">
+          {searchProduct.map((data) => (
+            <AllAppCard data={data} key={data.id} />
+          ))}
+        </div>
+      )}
     </div>
   );
 };
