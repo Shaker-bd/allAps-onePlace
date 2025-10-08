@@ -1,0 +1,43 @@
+import React, { useState } from "react";
+import useAppData from "../Hooks/useAppData";
+import AllAppCard from "./AllAppCard";
+
+const Apps = () => {
+  const allData = useAppData();
+  const { useData } = allData;
+  const [search, setSearch] = useState("");
+  const searchData = search.trim().toLowerCase();
+  const searchProduct = searchData
+    ? useData.filter((product) =>
+        product.title.toLowerCase().includes(searchData)
+      )
+    : useData;
+  // setSearch(searchProduct);
+  return (
+    <div className="container my-10">
+      <div className="flex justify-between items-center px-10 my-5">
+        <h2 className="text-lg font-bold">
+          All Products{" "}
+          <span className="text-[12px] text-gray-400">
+            ({searchProduct.length}) product found
+          </span>
+        </h2>
+        <label className="input">
+          <input
+            value={search}
+            onChange={(e) => setSearch(e.target.value)}
+            type="search"
+            placeholder="search"
+          />
+        </label>
+      </div>
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 mx-auto">
+        {searchProduct.map((data) => (
+          <AllAppCard data={data} key={data.id}></AllAppCard>
+        ))}
+      </div>
+    </div>
+  );
+};
+
+export default Apps;

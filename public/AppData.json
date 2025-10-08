@@ -1,0 +1,506 @@
+[
+  {
+    "image": "https://i.ibb.co.com/9HxzGsWL/174869.png",
+    "title": "ChatGPT",
+    "companyName": "OpenAI",
+    "id": 1,
+    "description": "Conversational AI assistant that helps with tasks, writing, coding, and more.",
+    "size": 50000000,
+    "reviews": 120000,
+    "ratingAvg": 4.7,
+    "downloads": 50000000,
+    "ratings": [
+      { "name": "1 star", "count": 2000 },
+      { "name": "2 star", "count": 3000 },
+      { "name": "3 star", "count": 8000 },
+      { "name": "4 star", "count": 30000 },
+      { "name": "5 star", "count": 77000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/KxrpcTxT/download.png",
+    "title": "TikTok",
+    "companyName": "ByteDance",
+    "id": 2,
+    "description": "Create, share, and browse short entertaining videos from creators worldwide.",
+    "size": 120000000,
+    "reviews": 9500000,
+    "ratingAvg": 4.5,
+    "downloads": 3000000000,
+    "ratings": [
+      { "name": "1 star", "count": 200000 },
+      { "name": "2 star", "count": 150000 },
+      { "name": "3 star", "count": 300000 },
+      { "name": "4 star", "count": 2000000 },
+      { "name": "5 star", "count": 7850000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/tw1nwqJQ/images.jpg",
+    "title": "Instagram",
+    "companyName": "Meta",
+    "id": 3,
+    "description": "Share photos, videos, stories, and discover creators you love.",
+    "size": 80000000,
+    "reviews": 15000000,
+    "ratingAvg": 4.6,
+    "downloads": 2000000000,
+    "ratings": [
+      { "name": "1 star", "count": 300000 },
+      { "name": "2 star", "count": 200000 },
+      { "name": "3 star", "count": 500000 },
+      { "name": "4 star", "count": 4000000 },
+      { "name": "5 star", "count": 10000000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/HfLspNgr/whats-app.jpg",
+    "title": "WhatsApp Messenger",
+    "companyName": "Meta",
+    "id": 4,
+    "description": "Message, call, and share media securely with friends and family.",
+    "size": 40000000,
+    "reviews": 22000000,
+    "ratingAvg": 4.4,
+    "downloads": 5000000000,
+    "ratings": [
+      { "name": "1 star", "count": 400000 },
+      { "name": "2 star", "count": 250000 },
+      { "name": "3 star", "count": 600000 },
+      { "name": "4 star", "count": 5000000 },
+      { "name": "5 star", "count": 16750000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/7xHPyxSq/face-book.png",
+    "title": "Facebook",
+    "companyName": "Meta",
+    "id": 5,
+    "description": "Connect, share posts, and stay updated with friends and groups.",
+    "size": 100000000,
+    "reviews": 18000000,
+    "ratingAvg": 4.2,
+    "downloads": 5000000000,
+    "ratings": [
+      { "name": "1 star", "count": 500000 },
+      { "name": "2 star", "count": 400000 },
+      { "name": "3 star", "count": 1000000 },
+      { "name": "4 star", "count": 6000000 },
+      { "name": "5 star", "count": 10100000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/4wyLm7fP/telegram.png",
+    "title": "Telegram",
+    "companyName": "Telegram FZ-LLC",
+    "id": 6,
+    "description": "Secure messaging app with fast performance and privacy focus.",
+    "size": 60000000,
+    "reviews": 12000000,
+    "ratingAvg": 4.5,
+    "downloads": 1000000000,
+    "ratings": [
+      { "name": "1 star", "count": 250000 },
+      { "name": "2 star", "count": 150000 },
+      { "name": "3 star", "count": 500000 },
+      { "name": "4 star", "count": 3000000 },
+      { "name": "5 star", "count": 8100000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/cpp2K9T/snapchat.png",
+    "title": "Snapchat",
+    "companyName": "Snap Inc.",
+    "id": 7,
+    "description": "Send fun disappearing photos and chat in real time with friends.",
+    "size": 70000000,
+    "reviews": 8000000,
+    "ratingAvg": 4.1,
+    "downloads": 1500000000,
+    "ratings": [
+      { "name": "1 star", "count": 300000 },
+      { "name": "2 star", "count": 200000 },
+      { "name": "3 star", "count": 500000 },
+      { "name": "4 star", "count": 2500000 },
+      { "name": "5 star", "count": 4500000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/zHnzMqrz/spotify.png",
+    "title": "Spotify",
+    "companyName": "Spotify Ltd.",
+    "id": 8,
+    "description": "Stream millions of songs, playlists, and podcasts anywhere.",
+    "size": 90000000,
+    "reviews": 20000000,
+    "ratingAvg": 4.4,
+    "downloads": 1000000000,
+    "ratings": [
+      { "name": "1 star", "count": 500000 },
+      { "name": "2 star", "count": 350000 },
+      { "name": "3 star", "count": 1000000 },
+      { "name": "4 star", "count": 4500000 },
+      { "name": "5 star", "count": 13650000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/tPZRhygf/youtube.png",
+    "title": "YouTube",
+    "companyName": "Google LLC",
+    "id": 9,
+    "description": "Watch, upload, and share videos across the world.",
+    "size": 120000000,
+    "reviews": 30000000,
+    "ratingAvg": 4.6,
+    "downloads": 10000000000,
+    "ratings": [
+      { "name": "1 star", "count": 800000 },
+      { "name": "2 star", "count": 600000 },
+      { "name": "3 star", "count": 1500000 },
+      { "name": "4 star", "count": 7000000 },
+      { "name": "5 star", "count": 20100000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/gFD1nhtG/google-map.jpg",
+    "title": "Google Maps",
+    "companyName": "Google LLC",
+    "id": 10,
+    "description": "Navigate, explore places, and get directions easily.",
+    "size": 60000000,
+    "reviews": 25000000,
+    "ratingAvg": 4.3,
+    "downloads": 5000000000,
+    "ratings": [
+      { "name": "1 star", "count": 600000 },
+      { "name": "2 star", "count": 400000 },
+      { "name": "3 star", "count": 1200000 },
+      { "name": "4 star", "count": 6000000 },
+      { "name": "5 star", "count": 16800000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/kVCq69HV/Uber.png",
+    "title": "Uber",
+    "companyName": "Uber Technologies",
+    "id": 11,
+    "description": "Ride-hailing and delivery services at your fingertips.",
+    "size": 80000000,
+    "reviews": 15000000,
+    "ratingAvg": 4.2,
+    "downloads": 1000000000,
+    "ratings": [
+      { "name": "1 star", "count": 400000 },
+      { "name": "2 star", "count": 300000 },
+      { "name": "3 star", "count": 1000000 },
+      { "name": "4 star", "count": 4000000 },
+      { "name": "5 star", "count": 9300000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/hR5RVztc/amazon.png",
+    "title": "Amazon Shopping",
+    "companyName": "Amazon Mobile LLC",
+    "id": 12,
+    "description": "Browse, buy products and track your orders easily.",
+    "size": 100000000,
+    "reviews": 10000000,
+    "ratingAvg": 4.5,
+    "downloads": 1000000000,
+    "ratings": [
+      { "name": "1 star", "count": 300000 },
+      { "name": "2 star", "count": 200000 },
+      { "name": "3 star", "count": 700000 },
+      { "name": "4 star", "count": 3000000 },
+      { "name": "5 star", "count": 6800000 }
+    ]
+  },
+  {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Zoom_Communications_Logo.svg",
+    "title": "Zoom Cloud Meetings",
+    "companyName": "Zoom Video Communications",
+    "id": 13,
+    "description": "Host and join video meetings, webinars, and online conferences.",
+    "size": 60000000,
+    "reviews": 8000000,
+    "ratingAvg": 4.3,
+    "downloads": 500000000,
+    "ratings": [
+      { "name": "1 star", "count": 150000 },
+      { "name": "2 star", "count": 100000 },
+      { "name": "3 star", "count": 300000 },
+      { "name": "4 star", "count": 2000000 },
+      { "name": "5 star", "count": 5450000 }
+    ]
+  },
+  {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/9/96/Gmail_Logo.svg",
+    "title": "Gmail",
+    "companyName": "Google LLC",
+    "id": 14,
+    "description": "Email service with spam filtering and Google integration.",
+    "size": 25000000,
+    "reviews": 12000000,
+    "ratingAvg": 4.2,
+    "downloads": 2000000000,
+    "ratings": [
+      { "name": "1 star", "count": 300000 },
+      { "name": "2 star", "count": 200000 },
+      { "name": "3 star", "count": 800000 },
+      { "name": "4 star", "count": 4000000 },
+      { "name": "5 star", "count": 6700000 }
+    ]
+  },
+  {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/8/87/Google_Chrome_icon_%282011%29.svg",
+    "title": "Google Chrome",
+    "companyName": "Google LLC",
+    "id": 15,
+    "description": "Fast, secure browser for web browsing and extensions.",
+    "size": 70000000,
+    "reviews": 20000000,
+    "ratingAvg": 4.3,
+    "downloads": 3000000000,
+    "ratings": [
+      { "name": "1 star", "count": 500000 },
+      { "name": "2 star", "count": 400000 },
+      { "name": "3 star", "count": 1500000 },
+      { "name": "4 star", "count": 5500000 },
+      { "name": "5 star", "count": 12100000 }
+    ]
+  },
+  {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Google_Photos_icon.svg",
+    "title": "Google Photos",
+    "companyName": "Google LLC",
+    "id": 16,
+    "description": "Store, edit, and share your photos securely in the cloud.",
+    "size": 85000000,
+    "reviews": 10000000,
+    "ratingAvg": 4.5,
+    "downloads": 1500000000,
+    "ratings": [
+      { "name": "1 star", "count": 200000 },
+      { "name": "2 star", "count": 150000 },
+      { "name": "3 star", "count": 400000 },
+      { "name": "4 star", "count": 2500000 },
+      { "name": "5 star", "count": 6750000 }
+    ]
+  },
+  {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Discord_logo.svg",
+    "title": "Discord",
+    "companyName": "Discord Inc.",
+    "id": 17,
+    "description": "Chat via voice, video, and text within communities or friends.",
+    "size": 70000000,
+    "reviews": 6000000,
+    "ratingAvg": 4.4,
+    "downloads": 500000000,
+    "ratings": [
+      { "name": "1 star", "count": 100000 },
+      { "name": "2 star", "count": 80000 },
+      { "name": "3 star", "count": 200000 },
+      { "name": "4 star", "count": 1200000 },
+      { "name": "5 star", "count": 4420000 }
+    ]
+  },
+  {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/8/8d/LinkedIn_logo.svg",
+    "title": "LinkedIn",
+    "companyName": "Microsoft Corporation",
+    "id": 18,
+    "description": "Professional networking, job search, and business connections.",
+    "size": 60000000,
+    "reviews": 2000000,
+    "ratingAvg": 4.1,
+    "downloads": 800000000,
+    "ratings": [
+      { "name": "1 star", "count": 80000 },
+      { "name": "2 star", "count": 60000 },
+      { "name": "3 star", "count": 200000 },
+      { "name": "4 star", "count": 900000 },
+      { "name": "5 star", "count": 760000 }
+    ]
+  },
+  {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Google_Drive_logo.svg",
+    "title": "Google Drive",
+    "companyName": "Google LLC",
+    "id": 19,
+    "description": "Store, sync, and share files across devices seamlessly.",
+    "size": 55000000,
+    "reviews": 5000000,
+    "ratingAvg": 4.3,
+    "downloads": 1000000000,
+    "ratings": [
+      { "name": "1 star", "count": 120000 },
+      { "name": "2 star", "count": 80000 },
+      { "name": "3 star", "count": 300000 },
+      { "name": "4 star", "count": 1800000 },
+      { "name": "5 star", "count": 2700000 }
+    ]
+  },
+  {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Dropbox_logo_2017.svg",
+    "title": "Dropbox",
+    "companyName": "Dropbox, Inc.",
+    "id": 20,
+    "description": "Save and share files, photos, and documents with ease.",
+    "size": 50000000,
+    "reviews": 3000000,
+    "ratingAvg": 4.2,
+    "downloads": 500000000,
+    "ratings": [
+      { "name": "1 star", "count": 50000 },
+      { "name": "2 star", "count": 40000 },
+      { "name": "3 star", "count": 150000 },
+      { "name": "4 star", "count": 700000 },
+      { "name": "5 star", "count": 2060000 }
+    ]
+  },
+  {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Skype_logo_2021.svg",
+    "title": "Skype",
+    "companyName": "Microsoft Corporation",
+    "id": 21,
+    "description": "Make video calls and chat with people worldwide.",
+    "size": 65000000,
+    "reviews": 4000000,
+    "ratingAvg": 4.0,
+    "downloads": 1000000000,
+    "ratings": [
+      { "name": "1 star", "count": 120000 },
+      { "name": "2 star", "count": 100000 },
+      { "name": "3 star", "count": 300000 },
+      { "name": "4 star", "count": 1600000 },
+      { "name": "5 star", "count": 1880000 }
+    ]
+  },
+  {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Evernote_logo.svg",
+    "title": "Evernote",
+    "companyName": "Evernote Corporation",
+    "id": 22,
+    "description": "Take notes, organize ideas, and plan your life.",
+    "size": 35000000,
+    "reviews": 2500000,
+    "ratingAvg": 4.3,
+    "downloads": 200000000,
+    "ratings": [
+      { "name": "1 star", "count": 50000 },
+      { "name": "2 star", "count": 30000 },
+      { "name": "3 star", "count": 100000 },
+      { "name": "4 star", "count": 700000 },
+      { "name": "5 star", "count": 1620000 }
+    ]
+  },
+  {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Strava_logo.svg",
+    "title": "Strava",
+    "companyName": "Strava Inc.",
+    "id": 23,
+    "description": "Track running, cycling, and workouts with GPS metrics.",
+    "size": 30000000,
+    "reviews": 1500000,
+    "ratingAvg": 4.4,
+    "downloads": 100000000,
+    "ratings": [
+      { "name": "1 star", "count": 20000 },
+      { "name": "2 star", "count": 15000 },
+      { "name": "3 star", "count": 50000 },
+      { "name": "4 star", "count": 350000 },
+      { "name": "5 star", "count": 1065000 }
+    ]
+  },
+  {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/1/11/Canva_Logo.svg",
+    "title": "Canva",
+    "companyName": "Canva Pty Ltd",
+    "id": 24,
+    "description": "Design graphics, presentations, and social media content easily.",
+    "size": 70000000,
+    "reviews": 10000000,
+    "ratingAvg": 4.6,
+    "downloads": 300000000,
+    "ratings": [
+      { "name": "1 star", "count": 80000 },
+      { "name": "2 star", "count": 60000 },
+      { "name": "3 star", "count": 200000 },
+      { "name": "4 star", "count": 1600000 },
+      { "name": "5 star", "count": 8060000 }
+    ]
+  },
+  {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Apple_Maps_logo.svg",
+    "title": "Maps",
+    "companyName": "Apple Inc.",
+    "id": 25,
+    "description": "Map, navigation, and location-based services from Apple.",
+    "size": 50000000,
+    "reviews": 3000000,
+    "ratingAvg": 4.2,
+    "downloads": 1000000000,
+    "ratings": [
+      { "name": "1 star", "count": 50000 },
+      { "name": "2 star", "count": 40000 },
+      { "name": "3 star", "count": 150000 },
+      { "name": "4 star", "count": 700000 },
+      { "name": "5 star", "count": 2060000 }
+    ]
+  },
+  {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Adobe_Photoshop_Express_logo.svg",
+    "title": "Photoshop Express",
+    "companyName": "Adobe Inc.",
+    "id": 26,
+    "description": "Quick photo editing tools with filters, cropping, and effects.",
+    "size": 55000000,
+    "reviews": 2000000,
+    "ratingAvg": 4.5,
+    "downloads": 100000000,
+    "ratings": [
+      { "name": "1 star", "count": 30000 },
+      { "name": "2 star", "count": 20000 },
+      { "name": "3 star", "count": 80000 },
+      { "name": "4 star", "count": 400000 },
+      { "name": "5 star", "count": 1410000 }
+    ]
+  },
+  {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Trello_Logo.svg",
+    "title": "Trello",
+    "companyName": "Atlassian",
+    "id": 27,
+    "description": "Organize tasks and projects using boards, lists, and cards.",
+    "size": 30000000,
+    "reviews": 1500000,
+    "ratingAvg": 4.4,
+    "downloads": 100000000,
+    "ratings": [
+      { "name": "1 star", "count": 20000 },
+      { "name": "2 star", "count": 15000 },
+      { "name": "3 star", "count": 50000 },
+      { "name": "4 star", "count": 350000 },
+      { "name": "5 star", "count": 1065000 }
+    ]
+  },
+  {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Dropbox_Logo_2017.svg",
+    "title": "Dropbox Paper",
+    "companyName": "Dropbox, Inc.",
+    "id": 28,
+    "description": "Collaborative document editor inside Dropbox cloud.",
+    "size": 30000000,
+    "reviews": 1000000,
+    "ratingAvg": 4.3,
+    "downloads": 50000000,
+    "ratings": [
+      { "name": "1 star", "count": 10000 },
+      { "name": "2 star", "count": 8000 },
+      { "name": "3 star", "count": 30000 },
+      { "name": "4 star", "count": 200000 },
+      { "name": "5 star", "count": 450000 }
+    ]
+  }
+]
