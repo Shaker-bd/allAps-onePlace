@@ -1,6 +1,8 @@
 import React, { useState } from "react";
 import useAppData from "../Hooks/useAppData";
 import AllAppCard from "./AllAppCard";
+import Icon from "../assets/icon-downloads.png";
+import Rating from "../assets/icon-ratings.png";
 
 const Apps = () => {
   const allData = useAppData();

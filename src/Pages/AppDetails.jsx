@@ -4,6 +4,17 @@ import useAppData from "../Hooks/useAppData";
 import Icon from "../assets/icon-downloads.png";
 import Rating from "../assets/icon-ratings.png";
 import Like from "../assets/icon-review.png";
+import {
+  Bar,
+  BarChart,
+  CartesianGrid,
+  Legend,
+  Rectangle,
+  ResponsiveContainer,
+  Tooltip,
+  XAxis,
+  YAxis,
+} from "recharts";
 
 const AppDetails = () => {
   const { id } = useParams();
@@ -23,7 +34,20 @@ const AppDetails = () => {
     downloads,
     reviews,
     size,
+    ratings,
   } = desiredData;
+
+  console.log(desiredData);
+  const handleLocalStorege = () => {
+    const existingData = JSON.parse(localStorage.getItem("wishlist"));
+    let updatedList = [];
+    if (existingData) {
+      updatedList = [...existingData, desiredData];
+    } else {
+      updatedList.push(desiredData);
+    }
+    localStorage.setItem("wishlist", JSON.stringify(updatedList));
+  };
   const downloadMilion = Number(downloads) / 1000000;
   const reviewMilion = Number(reviews) / 1000000;
 
@@ -64,12 +88,44 @@ const AppDetails = () => {
               </div>
             </div>
           </div>
-          <button className="btn btn-success btn-wide text-white">
+          <button
+            onClick={() => handleLocalStorege()}
+            className="btn btn-success btn-wide text-white"
+          >
             Install ({size}Mb)
           </button>
         </div>
       </div>
-      <div className="divider py-2"></div>
+      <div className="divider"></div>
+      <div className="w-[800px] h-[300px]">
+        <ResponsiveContainer width="100%" height="100%">
+          <BarChart
+            width={500}
+            height={300}
+            // data={ratings}
+            data={[...ratings].sort((a, b) => b.count - a.count)} //for showing bigger data top. Data reverse.
+            layout="vertical"
+            margin={{
+              top: 5,
+              right: 30,
+              left: 20,
+              bottom: 5,
+            }}
+          >
+            <CartesianGrid strokeDasharray="3 3" />
+            <XAxis type="number" />
+            <YAxis dataKey="name" type="category" />
+            <Tooltip />
+            <Legend />
+            <Bar
+              dataKey="count"
+              fill="#8884d8"
+              activeBar={<Rectangle fill="pink" stroke="blue" />}
+            />
+          </BarChart>
+        </ResponsiveContainer>
+      </div>
+      <div className="divider w-full"></div>
       <div>
         <h3 className="text-xl font-bold">Description</h3>
         <p> {description}</p>
