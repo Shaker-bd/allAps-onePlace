@@ -1,5 +1,5 @@
 import React from "react";
-import { NavLink } from "react-router";
+import { Link, NavLink } from "react-router";
 
 import { LuGithub } from "react-icons/lu";
 
@@ -40,9 +40,9 @@ const Navbar = () => {
             </li>
           </ul>
         </div>
-        <NavLink to="/" className="btn btn-ghost text-xl font-bold">
+        <Link to="/" className="btn btn-ghost text-xl font-bold">
           Apps Seeker
-        </NavLink>
+        </Link>
       </div>
       <div className="navbar-center hidden lg:flex">
         <ul className="menu menu-horizontal px-1 font-bold">

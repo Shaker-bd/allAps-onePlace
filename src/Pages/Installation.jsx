@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from "react";
 import Icon from "../assets/icon-downloads.png";
 import Rating from "../assets/icon-ratings.png";
+import { toast } from "react-toastify";
 
 const Installation = () => {
   const [wishlist, setWishList] = useState([]);
@@ -28,6 +29,7 @@ const Installation = () => {
 
     setWishList(updatedList);
     localStorage.setItem("wishlist", JSON.stringify(updatedList));
+    toast.warning("Removed App successfully!");
   };
 
   return (
@@ -46,7 +48,7 @@ const Installation = () => {
           className="px-1 btn"
         >
           <option value="none">Sort by download</option>
-          <option value="ascending">Low &lt; High</option>
+          <option value="ascending">Low &gt; High</option>
           <option value="descending">High &gt; Low</option>
         </select>
       </div>

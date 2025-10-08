@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useState } from "react";
 import { useParams } from "react-router";
 import useAppData from "../Hooks/useAppData";
 import Icon from "../assets/icon-downloads.png";
@@ -15,12 +15,14 @@ import {
   XAxis,
   YAxis,
 } from "recharts";
+import { toast } from "react-toastify";
 
 const AppDetails = () => {
   const { id } = useParams();
 
   const { useData } = useAppData();
   const desiredData = useData.find((d) => String(d.id) === id);
+  const [isInstalled, setIsInstalled] = useState(false);
   if (!desiredData) {
     return <p className="text-center mt-10">Loading or App Not Found...</p>;
   }
@@ -37,7 +39,6 @@ const AppDetails = () => {
     ratings,
   } = desiredData;
 
-  console.log(desiredData);
   const handleLocalStorege = () => {
     const existingData = JSON.parse(localStorage.getItem("wishlist"));
     let updatedList = [];
@@ -47,6 +48,9 @@ const AppDetails = () => {
       updatedList.push(desiredData);
     }
     localStorage.setItem("wishlist", JSON.stringify(updatedList));
+
+    toast.success("App installed successfully!");
+    setIsInstalled(true);
   };
   const downloadMilion = Number(downloads) / 1000000;
   const reviewMilion = Number(reviews) / 1000000;
@@ -90,9 +94,10 @@ const AppDetails = () => {
           </div>
           <button
             onClick={() => handleLocalStorege()}
+            disabled={isInstalled}
             className="btn btn-success btn-wide text-white"
           >
-            Install ({size}Mb)
+            {isInstalled ? "Installed" : `Install (${size}Mb)`}
           </button>
         </div>
       </div>
