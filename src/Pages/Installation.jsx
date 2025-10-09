@@ -11,7 +11,13 @@ const Installation = () => {
     const storedData = JSON.parse(localStorage.getItem("wishlist"));
     if (storedData) setWishList(storedData);
   }, []);
-
+  if (wishlist.length === 0) {
+    return (
+      <h2 className="text-2xl font-bold text-center mt-5 md:mt-20">
+        No Data Found
+      </h2>
+    );
+  }
   const handleOrder = (() => {
     if (sortOrder === "ascending") {
       return [...wishlist].sort((a, b) => a.downloads - b.downloads);

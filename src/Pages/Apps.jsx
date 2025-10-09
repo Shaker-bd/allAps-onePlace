@@ -1,29 +1,37 @@
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
 import useAppData from "../Hooks/useAppData";
 import AllAppCard from "./AllAppCard";
-import Icon from "../assets/icon-downloads.png";
-import Rating from "../assets/icon-ratings.png";
+
+import ErrorLogo from "../assets/App-Error.png";
+import LoadingSipnner from "../Components/LoadingSipnner";
 
 const Apps = () => {
-  const allData = useAppData();
-  const { useData } = allData;
+  const { useData } = useAppData();
   const [search, setSearch] = useState("");
-  const searchData = search.trim().toLowerCase();
-  const searchProduct = searchData
-    ? useData.filter((product) =>
-        product.title.toLowerCase().includes(searchData)
-      )
-    : useData;
-  // if (searchProduct.length === 0) {
-  //   console.log("No app found");
-  // }
+  const [filteredData, setFilteredData] = useState([]);
+  const [searchLoading, setSearchLoading] = useState(false);
+  useEffect(() => {
+    setSearchLoading(true);
+    const timeout = setTimeout(() => {
+      const searchText = search.trim().toLowerCase();
+      const result = searchText
+        ? useData.filter((product) =>
+            product.title.toLowerCase().includes(searchText)
+          )
+        : useData;
+      setFilteredData(result);
+      setSearchLoading(false);
+    }, 4000);
+    return () => clearTimeout(timeout);
+  }, [search, useData]);
+
   return (
     <div className="container my-10">
       <div className="flex justify-between items-center px-10 my-5">
         <h2 className="text-lg font-bold">
           All Apps{" "}
           <span className="text-[12px] text-gray-400">
-            ({searchProduct.length}) apps found
+            ({filteredData.length}) apps found
           </span>
         </h2>
         <label className="input">
@@ -35,16 +43,27 @@ const Apps = () => {
           />
         </label>
       </div>
-      {searchProduct.length === 0 ? (
-        <div className="text-center text-gray-500 mt-10">
-          <h3 className="text-xl md:text-2xl font-bold">No apps found 😢</h3>
-          <p>Try searching with a different keyword.</p>
+      {filteredData.length === 0 ? (
+        <div className="flex flex-col justify-center items-center mt-10">
+          <figure className="max-w-[300px] max-h-[300px]">
+            <img src={ErrorLogo} alt="" />
+          </figure>
+
+          <p className="text-2xl text-blue-500 font-bold bg-amber-300 p-2 mt-5">
+            Try to search with a{" "}
+            <span className="text-red-600">different keyword.</span>
+          </p>
         </div>
       ) : (
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 mx-auto">
-          {searchProduct.map((data) => (
-            <AllAppCard data={data} key={data.id} />
-          ))}
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5 mx-auto">
+          {/* Loading Spinner */}
+          {searchLoading ? (
+            <div className="flex justify-center items-center mt-20">
+              <LoadingSipnner />
+            </div>
+          ) : (
+            filteredData.map((data) => <AllAppCard data={data} key={data.id} />)
+          )}
         </div>
       )}
     </div>

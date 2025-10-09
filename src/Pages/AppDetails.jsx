@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import { useParams } from "react-router";
+import { Link, useParams } from "react-router";
 import useAppData from "../Hooks/useAppData";
 import Icon from "../assets/icon-downloads.png";
 import Rating from "../assets/icon-ratings.png";
@@ -24,7 +24,16 @@ const AppDetails = () => {
   const desiredData = useData.find((d) => String(d.id) === id);
   const [isInstalled, setIsInstalled] = useState(false);
   if (!desiredData) {
-    return <p className="text-center mt-10">Loading or App Not Found...</p>;
+    return (
+      <div className="flex flex-col items-center">
+        <h1 className="text-center text-2xl md:text-5xl font-bold mt-10">
+          App Not Found
+        </h1>
+        <Link to="/" className="btn btn-primary text-white mt-5">
+          Back to Home
+        </Link>
+      </div>
+    );
   }
 
   const {
