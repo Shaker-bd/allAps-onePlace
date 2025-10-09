@@ -6,10 +6,20 @@ import ErrorLogo from "../assets/App-Error.png";
 import LoadingSipnner from "../Components/LoadingSipnner";
 
 const Apps = () => {
-  const { useData } = useAppData();
+  const { useData, loading } = useAppData();
   const [search, setSearch] = useState("");
   const [filteredData, setFilteredData] = useState([]);
   const [searchLoading, setSearchLoading] = useState(false);
+  const [initialLoading, setInitialLoading] = useState(true);
+  useEffect(() => {
+    if (useData.length > 0) {
+      setFilteredData(useData);
+      const timeout = setTimeout(() => {
+        setInitialLoading(false);
+      }, 2000); // spinner for 2 seconds initially
+      return () => clearTimeout(timeout);
+    }
+  }, [useData]);
   useEffect(() => {
     setSearchLoading(true);
     const timeout = setTimeout(() => {
@@ -57,7 +67,7 @@ const Apps = () => {
       ) : (
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5 mx-auto">
           {/* Loading Spinner */}
-          {searchLoading ? (
+          {searchLoading || initialLoading ? (
             <div className="flex justify-center items-center mt-20">
               <LoadingSipnner />
             </div>
