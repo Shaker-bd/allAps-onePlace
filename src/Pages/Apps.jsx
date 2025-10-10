@@ -6,7 +6,7 @@ import ErrorLogo from "../assets/App-Error.png";
 import LoadingSipnner from "../Components/LoadingSipnner";
 
 const Apps = () => {
-  const { useData, loading } = useAppData();
+  const { useData } = useAppData();
   const [search, setSearch] = useState("");
   const [filteredData, setFilteredData] = useState([]);
   const [searchLoading, setSearchLoading] = useState(false);
@@ -20,6 +20,7 @@ const Apps = () => {
       return () => clearTimeout(timeout);
     }
   }, [useData]);
+
   useEffect(() => {
     setSearchLoading(true);
     const timeout = setTimeout(() => {
